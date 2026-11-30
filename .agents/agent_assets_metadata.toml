@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "ZgjliGFaJHrTu2xi6qbIv"
+uri = "file://generated-artifacts/salarywise-demo.mp4"
+type = "video"
+title = "Salarywise — 49-second demo"
+description = "Recorded walkthrough of real employee creation, viewing, salary editing, country/job-title insights, and confirmed deletion."
+logical_id = "49bfe429-7978-4536-a662-dd983da6c94b"
+content_hash = "sha256:f6d2ab072969c7382a9a3291b8084235bcd80e68e8b45189543728bb9d265beb"
+size = 2929909
+mtime_ms = 1795607206978
+storage_uri = "gcs://replit-rams-assets-pike/rams/assets/repl:d8e745af-77e0-4b3f-a317-6b947b89204d/49bfe429-7978-4536-a662-dd983da6c94b/34aeec7f-af10-4333-ab50-fd188c614032"
+storage_version_token = "1795607261162158"
+content_type = "video/mp4"
